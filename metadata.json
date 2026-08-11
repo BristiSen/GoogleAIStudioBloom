@@ -1,0 +1,6 @@
+{
+  "name": "Bloom — Growth Garden",
+  "description": "A cute, beginner-friendly virtual garden habit tracker, study planner, and AI mentor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
